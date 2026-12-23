@@ -1,0 +1,231 @@
+*{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: Arial;
+}
+.box{
+  width: 100%;
+  height: 100vh;
+}
+header{
+  height: 10vh;
+  background: white;
+  padding: 15px 60px;
+}
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+a{
+  text-decoration: none;
+  color: black;
+  font-size: 23px;
+}
+.mainpage{
+  font-weight: 1000;
+  font-size: 40px;
+  width: 200px;
+  height: 60px;
+  color: black;
+}
+.nav_main{
+  height: 100%;
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+.main{
+  width: 100%;
+  height: 90vh;
+  background: #f6f6f6;
+}
+.nav_right{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.nav_right img{
+  width: 35px;
+  cursor: pointer;
+}
+.cart-quant{
+  position: absolute;
+  right: 61px;
+  color: black;
+  background: white;
+  border-radius: 5px;
+  width: 15px;
+  height: 20px;
+  top: 40px;
+  text-align: center;
+  font-size: 16px;
+}
+.preloader {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, #23242a, #0b0b0e 62%, #060608);
+  color: #faf9f4;
+  animation: intro-exit .32s 2.68s ease-in forwards;
+}
+
+.intro-top, .intro-bottom {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+}
+
+.intro-top, .intro-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.intro-top {
+  top: 6%;
+  font-size: 18px;
+  font-weight: 1000;
+  letter-spacing: -.07em;
+}
+
+.intro-top i {
+  width: 84px;
+  height: 23px;
+  background: repeating-linear-gradient(90deg, #eee 0 2px, transparent 2px 4px, #eee 4px 5px, transparent 5px 7px, #eee 7px 11px, transparent 11px 14px);
+}
+
+.intro-art {
+  width: min(93vw, 110vh, 1100px);
+  aspect-ratio: 900 / 480;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  animation: intro-zoom 2.85s cubic-bezier(.16,.8,.3,1) both;
+}
+
+.intro-art > * {
+  grid-area: 1 / 1;
+}
+
+.intro-orbit {
+  width: 100%;
+  overflow: visible;
+  animation: intro-turn 2.85s cubic-bezier(.19,.83,.33,1) both;
+}
+
+.intro-art h1 {
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: min(16.3vw, 19.3vh, 193px);
+  font-weight: 1000;
+  letter-spacing: -.09em;
+  padding-right: .09em;
+  line-height: 1.2;
+  transform: scaleY(1.12);
+  animation: intro-word .72s cubic-bezier(.2,.8,.23,1) both;
+}
+
+.intro-shine {
+  animation: intro-light 2.8s linear both;
+}
+
+.intro-star {
+  transform-origin: 700px 73px;
+  animation: intro-spark 2.5s .2s cubic-bezier(.22,.73,.3,1) both;
+}
+
+.intro-bottom {
+  bottom: 7%;
+}
+
+.intro-caption {
+  margin-bottom: 14px;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+
+.intro-count {
+  height: 1em;
+  overflow: hidden;
+  font-size: clamp(22px, 3vw, 40px);
+  letter-spacing: -.05em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.intro-count span, .intro-count b {
+  display: block;
+  line-height: 1;
+}
+
+.intro-count span {
+  animation: intro-digits 2.55s steps(100) forwards;
+}
+
+.preloader .loader {
+  height: 3px;
+  background: #37373a;
+}
+
+.preloader .loader::after {
+  content: "";
+  display: block;
+  height: 100%;
+  background: #ff5426;
+  transform-origin: left;
+  animation: intro-progress 2.55s linear forwards;
+}
+
+@keyframes intro-digits {
+  to { transform: translateY(-100em); }
+}
+
+@keyframes intro-progress {
+  from { transform: scaleX(0); }
+}
+
+@keyframes intro-word {
+  from { clip-path: inset(100% 0 0); }
+  to { clip-path: inset(0); }
+}
+
+@keyframes intro-turn {
+  from { transform: rotate(32deg) scale(.8); }
+  to { transform: rotate(-4deg); }
+}
+
+@keyframes intro-light {
+  to { stroke-dashoffset: -100; }
+}
+
+@keyframes intro-zoom {
+  from { transform: scale(.76); opacity: 0; }
+  22% { opacity: 1; }
+  to { transform: scale(1.03); }
+}
+
+@keyframes intro-spark {
+  from { transform: scale(0) rotate(-200deg); }
+  40% { transform: scale(1.2) rotate(-45deg); }
+  to { transform: scale(1) rotate(90deg); }
+}
+
+@keyframes intro-exit {
+  to { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preloader, .intro-art, .intro-art > *, .intro-shine, .intro-star {
+    animation: none;
+  }
+
+  .intro-count {
+    display: none;
+  }
+}
+

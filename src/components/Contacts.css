@@ -1,0 +1,31 @@
+.contacts_block{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 60px;
+    background: #f6f6f6;
+    position: relative;
+    height: 70vh;
+}
+.contacts_block h3{
+    margin-top: 15px;
+    font-size: 60px;
+    font-weight: 800;
+}
+.contacts_block>img{
+    position: absolute;
+    right: 0;
+    top: 30px;
+}
+.contacts_block p{
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+    margin-top: 50px;
+}
+.contacts_block>p>img{
+    width: 40px;
+    margin-top: -2.5px;
+    display: block;
+    float: left;
+    margin-right: 40px;
+}

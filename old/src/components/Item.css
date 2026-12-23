@@ -1,0 +1,45 @@
+.items{
+    display: flex;
+    justify-content: start;
+    padding: 30px;
+    gap: 50px;
+}
+.item_block{
+    width: 15%;
+    height: 450px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+.item_block img{
+    background: #e4e3e4;
+    width: 100%;
+    height: 300px;
+}
+.item_block .title{
+    margin-top: 15px;
+    font-size: 22px;
+    font-weight: 600;
+}
+.item_block .price{
+    margin-top: 20px;
+    font-weight: 700;
+    font-size: 25px;
+}
+.item_block button{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    border-radius: 15px;
+    background: black;
+    border: 0;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    cursor: pointer;
+}
+.details{
+    font-size: 20px;
+    margin-top: 10px;
+    text-decoration: underline;
+}

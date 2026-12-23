@@ -1,0 +1,109 @@
+.checkout-block{
+    width: 100%;
+    height: 70vh;
+    padding: 50px;
+    padding-top: 0;
+}
+.checkout-main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+h4{
+    font-size: 40px;
+}
+.details{
+    display: flex;
+    flex-direction: column;
+}
+.checkout-left{
+    width: 50%;
+}
+.checkout-items{
+    background: white;
+    border: 1px solid lightgray;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.checkout-right{
+    width: 50%;
+}
+.checkout-item{
+    height: 175px;
+    padding: 5px;
+    border: 1px solid lightgray;
+}
+
+.details{
+    background: white;
+    border: 1px solid lightgray;
+    border-radius: 15px;
+    padding: 20px;
+}
+.details-buttons{
+    display: flex;
+    gap: 25px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+.details-buttons input{
+    padding: 15px;
+    background: white;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    width: 200px;
+}
+.details-buttons select{
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.more-details{
+    display: flex;
+    justify-content: space-between;
+}
+.details-choose{
+    margin-top: 15px;
+}
+.info-details input{
+    margin-right: 10px;
+}
+.checkout-right{
+    background: #f0ebfc;
+    border: 0;
+}
+.checkout-right button{
+    background: #553aa1;
+}
+.details{
+    text-decoration: none;
+}
+
+
+
+
+
+.delivery {
+  position: relative;
+}
+
+.cities-list {
+  width: 100%;
+  background: white;
+  border: 1px solid #ddd;
+  z-index: 10;
+}
+
+.cities-list div {
+  padding: 12px;
+  cursor: pointer;
+}
+
+.cities-list div:hover {
+  background: #f2f2f2;
+}
